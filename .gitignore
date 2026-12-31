@@ -1,0 +1,12 @@
+# Yahoo's option quotes can't be republished
+data/
+
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db

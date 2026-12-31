@@ -1,0 +1,8 @@
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+matplotlib>=3.8
+jupyter
+pytest
+# only for Part 7 of the notebook, to download a fresh option chain:
+# yfinance
